@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pearls Ink | Old School Art & Tattoo</title>
+
+<!-- Vintage Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #f4efe6;
+  --black: #111111;
+  --red: #7a1c1c;
+  --gold: #c2a65a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Special Elite', cursive;
+  background-color: var(--cream);
+  color: var(--black);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--black);
+  color: var(--cream);
+  padding: 2rem;
+  text-align: center;
+  border-bottom: 4px solid var(--gold);
+}
+
+header h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 3rem;
+  letter-spacing: 4px;
+}
+
+header p {
+  margin-top: 10px;
+  color: var(--gold);
+  font-size: 1rem;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--cream);
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1520975916090-3105956dac38') center/cover;
+  color: var(--cream);
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  font-family: 'Cinzel', serif;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  margin-top: 1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 12px 30px;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 2rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 3px solid var(--black);
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  border-color: var(--red);
+}
+
+footer {
+  background: var(--black);
+  color: var(--cream);
+  text-align: center;
+  padding: 2rem;
+  border-top: 4px solid var(--gold);
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>PEARLS INK</h1>
+  <p>Old School Love • Prison Art • Vintage Tattoo</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Ink With Meaning</h2>
+  <p>Hand-drawn old school designs inspired by vintage love letters, prison art, loyalty, heartbreak, and timeless tattoo culture.</p>
+  <a href="#gallery" class="btn">View My Work</a>
+</section>
+
+<section id="about">
+  <h2>About The Artist</h2>
+  <p>
+    Pearls Ink is built on raw expression, loyalty, love, and survival.  
+    Inspired by classic American traditional tattooing and prison art symbolism,  
+    every piece carries emotion, story, and edge.
+  </p>
+</section>
+
+<section id="gallery">
+  <h2>Featured Work</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1595433562696-3f9b7e0e3c36" alt="Art 1">
+    <img src="https://images.unsplash.com/photo-1603167820713-5a1f33d7b93a" alt="Art 2">
+    <img src="https://images.unsplash.com/photo-1602588793042-5d2f2e7e68a5" alt="Art 3">
+  </div>
+</section>
+
+<section id="shop">
+  <h2>Shop Prints & Designs</h2>
+  <p>Coming Soon – Limited edition prints and custom tattoo flash available.</p>
+  <a href="mailto:your@email.com" class="btn">Inquire Now</a>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: your@email.com</p>
+  <p>Instagram: @pearlsink</p>
+</section>
+
+<footer>
+  <p>© 2026 Pearls Ink. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
